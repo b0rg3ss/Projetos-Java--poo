@@ -12,11 +12,9 @@ public class Main {
 
         bib.mostrarLivros();
 
-        // Empréstimo
         bib.emprestarLivro("1984");
         bib.mostrarLivros();
 
-        // Devolução
         bib.devolverLivro("1984");
         bib.mostrarLivros();
     }

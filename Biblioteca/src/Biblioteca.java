@@ -30,7 +30,6 @@ public class Biblioteca {
     public void devolverLivro(String titulo){
         for(int i = 0; i < contador; i++){
             if(livros[i].getTitulo().equals(titulo)){
-                livros[i].devolver();
                 return;
             }
         }
